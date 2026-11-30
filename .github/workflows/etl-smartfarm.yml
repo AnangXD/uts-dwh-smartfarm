@@ -25,3 +25,9 @@ jobs:
       - name: Jalankan Skrip ETL Smart Farming
         run: |
           python etl_smartfarm.py
+
+      - name: Upload Hasil Database SQLite
+        uses: actions/upload-artifact@v4
+        with:
+          name: hasil-dwh-smartfarm
+          path: dwh_smartfarm.db
